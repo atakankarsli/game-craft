@@ -67,7 +67,7 @@ for (const cat of CATEGORIES) {
     lines.push(`## ${String(t.n).padStart(2, "0")}. ${t.name}`)
     lines.push(``)
     lines.push(`- **ID:** \`${t.id}\` · **Aliases:** ${t.alias}`)
-    lines.push(`- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=${t.id}`)
+    lines.push(`- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=${t.id}`)
     lines.push(`- **12-frame visual sheet (for vision agents & humans):** \`assets/sheets/${t.id}.png\``)
     lines.push(`- **Core idea:** ${t.hook}`)
     lines.push(`- **Symptoms fixed:** ${t.symptoms.map((s) => `\`${s}\``).join(", ")}`)

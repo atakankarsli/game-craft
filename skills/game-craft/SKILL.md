@@ -50,7 +50,7 @@ Every one of the 65 techniques includes a bundled 12-frame labelled contact shee
 
 - **If your host supports image reading:** open ONLY the 1–4 selected `assets/sheets/<id>.png` files before writing code. Row 1 shows the broken baseline (`BEFORE` / `LOW`); Rows 2–3 show the target craft progression (`AFTER` / `TARGET`) with timestamps and pass criteria. Never open all 65 images at once.
 - **If your host has no image reader:** follow the `Reads as`, `Fails as`, parameter table, and `Check` fields in the matching reference doc.
-- Hosted interactive live demos for humans: `https://atakankarsli.github.io/game-craft/?term=<id>`.
+- Hosted interactive live demos for humans: `https://game-craft-lab.vercel.app/?term=<id>`.
 
 ## Step 2: Diagnose → Contract → Build → Verify
 

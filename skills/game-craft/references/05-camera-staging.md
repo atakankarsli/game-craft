@@ -21,7 +21,7 @@
 ## 38. Focal Length Compression & Dolly Zoom
 
 - **ID:** `focal-dolly-zoom` · **Aliases:** 18 mm vs 100 mm · Vertigo shot
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=focal-dolly-zoom
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=focal-dolly-zoom
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/focal-dolly-zoom.png`
 - **Core idea:** Wide lenses push the background far away; long lenses stack it right behind the subject. Pull back while zooming in and the hero stays put while the world warps.
 - **Symptoms fixed:** `distorted`, `fisheye`, `flat background`, `boring camera`, `wide angle`, `lens`
@@ -103,7 +103,7 @@ export function dollyZoom(dt: number, subject: THREE.Vector3) {
 ## 39. Portrait 9:16 FOV Trap
 
 - **ID:** `portrait-fov-trap` · **Aliases:** Vertical vs horizontal FOV lock
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=portrait-fov-trap
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=portrait-fov-trap
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/portrait-fov-trap.png`
 - **Core idea:** Engines lock the vertical field of view, so a tall phone shows a narrow sliver of the world. Lock the horizontal coverage and portrait players see the same width, plus more sky and ground.
 - **Symptoms fixed:** `cropped`, `cut off`, `zoomed in`, `narrow view`, `portrait`, `aspect ratio`, `phone`
@@ -182,7 +182,7 @@ fitHorizontal();
 ## 40. Camera Deadzone & Velocity Look-Ahead
 
 - **ID:** `camera-deadzone-lookahead` · **Aliases:** Soft zone · lead room · damping
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=camera-deadzone-lookahead
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=camera-deadzone-lookahead
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/camera-deadzone-lookahead.png`
 - **Core idea:** Let the player move freely inside a box before the camera follows, and shift the camera ahead of their velocity. The world stops jittering with every step and players see what's coming.
 - **Symptoms fixed:** `jittery camera`, `nauseous`, `motion sick`, `twitchy`, `can't see ahead`, `camera lag`
@@ -266,7 +266,7 @@ export function followUpdate(dt: number, player: THREE.Vector3) {
 ## 41. Tilt-Shift Miniature & DOF Band
 
 - **ID:** `tilt-shift-dof` · **Aliases:** Toy-town blur · focus band
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=tilt-shift-dof
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=tilt-shift-dof
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/tilt-shift-dof.png`
 - **Core idea:** Blur the top and bottom of a high-angle view and keep a horizontal band sharp. The brain reads it as a tiny model, which makes city builders and dioramas charming.
 - **Symptoms fixed:** `busy`, `flat`, `map like`, `cluttered`, `sterile`, `boring top-down`, `diorama`
@@ -342,7 +342,7 @@ addEventListener('resize', () => composer.setSize(innerWidth, innerHeight));
 ## 42. Multi-Plane Depth & Parallax
 
 - **ID:** `multiplane-parallax` · **Aliases:** Speed ratios · foreground framing
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=multiplane-parallax
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=multiplane-parallax
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/multiplane-parallax.png`
 - **Core idea:** Split the backdrop into planes that scroll at different speeds: far slow, near fast, foreground faster than the action. A flat scroller gains real depth.
 - **Symptoms fixed:** `flat`, `no depth`, `wallpaper`, `2d looks flat`, `boring background`, `side scroller`
@@ -420,7 +420,7 @@ export function parallaxUpdate() {
 ## 43. Camera Occluder Cutout
 
 - **ID:** `occluder-cutout` · **Aliases:** Dither window · x-ray silhouette
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=occluder-cutout
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=occluder-cutout
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/occluder-cutout.png`
 - **Core idea:** When the hero walks behind a wall, punch a dithered hole around them or draw their silhouette through it. The world stays solid and the player never loses their character.
 - **Symptoms fixed:** `can't see character`, `hidden`, `lost player`, `occluded`, `wall blocks view`, `behind wall`
@@ -503,7 +503,7 @@ export function patchOccluder(mat: THREE.Material) {
 ## 44. 150 px Silhouette Test & Figure-Ground
 
 - **ID:** `silhouette-test` · **Aliases:** Readability · contrast ratio
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=silhouette-test
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=silhouette-test
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/silhouette-test.png`
 - **Core idea:** Fill each character solid black at 150 px tall: if you can still tell who it is, the design reads. Then check figure-ground contrast against your real backgrounds.
 - **Symptoms fixed:** `generic`, `unreadable`, `blob`, `can't tell apart`, `same silhouette`, `low contrast`, `character design`
@@ -580,7 +580,7 @@ export function silhouetteFrame() {
 ## 45. Thirds, Lead Room & Planimetric Symmetry
 
 - **ID:** `composition-thirds` · **Aliases:** Headroom · framing
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=composition-thirds
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=composition-thirds
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/composition-thirds.png`
 - **Core idea:** Put the subject on a third with space in front of where they look or walk and keep the horizon off the centre line, or go fully frontal and symmetric on purpose. Frames tell a story.
 - **Symptoms fixed:** `boring framing`, `static`, `centered`, `cramped`, `awkward composition`, `framing`

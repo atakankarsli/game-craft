@@ -22,7 +22,7 @@
 ## 20. Chromatic Shadows: Warm Key, Cool Fill
 
 - **ID:** `chromatic-shadows` · **Aliases:** Tinted shadows · colour temperature split
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=chromatic-shadows
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=chromatic-shadows
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/chromatic-shadows.png`
 - **Core idea:** Light with a warm key and let shadows pick up a cool violet-blue fill. Colour survives in the dark and the image looks painted, not burnt.
 - **Symptoms fixed:** `muddy`, `grey shadows`, `dirty`, `dull`, `lifeless`, `black shadows`, `desaturated`
@@ -104,7 +104,7 @@ mat.onBeforeCompile = (s) => {
 ## 21. Contre-Jour Rim Light & Fresnel
 
 - **ID:** `rim-fresnel` · **Aliases:** Backlight rim · (1 − N·V)^p
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=rim-fresnel
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=rim-fresnel
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/rim-fresnel.png`
 - **Core idea:** Add a bright edge where surfaces turn away from the camera, motivated by a light behind the subject. Characters separate from dark or busy backgrounds instantly.
 - **Symptoms fixed:** `blends in`, `lost silhouette`, `flat`, `character disappears`, `no separation`, `dark scene`
@@ -184,7 +184,7 @@ mat.onBeforeCompile = (s) => {
 ## 22. Aerial Perspective & Height Fog
 
 - **ID:** `aerial-perspective` · **Aliases:** Atmospheric depth · haze layers
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=aerial-perspective
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=aerial-perspective
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/aerial-perspective.png`
 - **Core idea:** Push distant layers toward the sky colour: lighter, cooler, less saturated, with fog pooling in valleys. Flat cut-outs become miles of space.
 - **Symptoms fixed:** `flat`, `cardboard`, `no depth`, `cluttered background`, `busy`, `same value`
@@ -266,7 +266,7 @@ mat.onBeforeCompile = (s) => {
 ## 23. Wrapped Lighting & Warm Terminator
 
 - **ID:** `wrapped-lighting` · **Aliases:** Half-Lambert · light wrap · ramp
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=wrapped-lighting
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=wrapped-lighting
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/wrapped-lighting.png`
 - **Core idea:** Let light wrap past the 90° line and tint the transition band warm red. Round forms read soft and fleshy instead of having a hard black edge.
 - **Symptoms fixed:** `harsh shadow`, `plastic`, `cg look`, `hard terminator`, `black edge`, `skin`
@@ -351,7 +351,7 @@ toon.onBeforeCompile = (s) => {
 ## 24. Crepuscular God Rays & Dust Motes
 
 - **ID:** `god-rays` · **Aliases:** Light shafts · radial scattering
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=god-rays
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=god-rays
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/god-rays.png`
 - **Core idea:** Blur the visible sky radially toward the sun so light streams through the gaps, and let dust glint only inside the beams. The air gains volume and the scene a direction.
 - **Symptoms fixed:** `empty air`, `flat`, `no atmosphere`, `boring light`, `dull forest`, `no depth`
@@ -433,7 +433,7 @@ renderer.setAnimationLoop(() => composer.render());
 ## 25. Hemisphere Bounce & Warm-Tinted AO
 
 - **ID:** `hemisphere-ao` · **Aliases:** Sky/ground ambient · coloured occlusion
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=hemisphere-ao
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=hemisphere-ao
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/hemisphere-ao.png`
 - **Core idea:** Light undersides with the ground's colour and tops with the sky's, and let crevices darken toward warm brown instead of soot grey. Objects sit in the world, not a void.
 - **Symptoms fixed:** `dirty ao`, `grey`, `flat ambient`, `floating`, `sooty`, `lifeless`, `black ao`
@@ -513,7 +513,7 @@ mat.onBeforeCompile = (s) => {
 ## 26. Contact Shadows & Altitude-Scaled Blobs
 
 - **ID:** `contact-shadows` · **Aliases:** Grounding · drop shadow
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=contact-shadows
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=contact-shadows
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/contact-shadows.png`
 - **Core idea:** Put a soft dark shadow under every object: tight and dark when touching, wider and fainter as it rises. Altitude becomes readable and nothing floats.
 - **Symptoms fixed:** `floating`, `hovering`, `not grounded`, `sliding`, `depth unclear`, `no shadow`
@@ -597,7 +597,7 @@ export function blobUpdate(mover: THREE.Object3D, r0 = 0.8, a0 = 0.75, hMax = 3)
 ## 27. Motivated Practicals & Inverse-Square Pools
 
 - **ID:** `practicals-inverse-square` · **Aliases:** Lanterns · physical falloff
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=practicals-inverse-square
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=practicals-inverse-square
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/practicals-inverse-square.png`
 - **Core idea:** Light night scenes from visible sources (lanterns, windows) and let their light fall off with distance squared: hot cores, long soft tails, believable pools.
 - **Symptoms fixed:** `flat light`, `sticker`, `fake light`, `unmotivated`, `dark scene`, `night`
@@ -678,7 +678,7 @@ export function flicker(t: number) {
 ## 28. Key-to-Fill Lighting Ratio
 
 - **ID:** `key-fill-ratio` · **Aliases:** High-key · portrait 3:1 · chiaroscuro
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=key-fill-ratio
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=key-fill-ratio
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/key-fill-ratio.png`
 - **Core idea:** Decide how much brighter the lit side is than the shadow side: 1:1 is cheerful and flat, 3:1 a flattering portrait, 8:1 and beyond is drama.
 - **Symptoms fixed:** `flat`, `washed out`, `too dark`, `no mood`, `crushed`, `harsh`, `contrast`

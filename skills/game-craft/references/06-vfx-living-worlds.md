@@ -21,7 +21,7 @@
 ## 46. Noise Dissolve + HDR Ember Edge
 
 - **ID:** `dissolve-ember` · **Aliases:** Burn-away · erosion threshold
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=dissolve-ember
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=dissolve-ember
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/dissolve-ember.png`
 - **Core idea:** Erase an object by thresholding a noise texture, and paint a thin hot band at the boundary that pushes past white so bloom catches it. Things burn away instead of blinking out.
 - **Symptoms fixed:** `pop out`, `disappear`, `blink out`, `cheap death`, `flat dissolve`, `despawn`
@@ -97,7 +97,7 @@ mat.onBeforeCompile = (s) => {
 ## 47. Dual-Phase Flow Maps & Shoreline Foam
 
 - **ID:** `flow-map-foam` · **Aliases:** Flowmap water · depth foam
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=flow-map-foam
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=flow-map-foam
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/flow-map-foam.png`
 - **Core idea:** Advect the water texture along a painted flow field using two time-offset copies cross-faded so the reset never shows, and add foam where the water is shallow against rocks and shore.
 - **Symptoms fixed:** `fake water`, `pulsing`, `sliding texture`, `static water`, `no foam`, `river`
@@ -180,7 +180,7 @@ void main() {
 ## 48. Tapered Ribbon Trails & Velocity Sparks
 
 - **ID:** `ribbon-trails` · **Aliases:** Trail renderer · stretched billboards
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=ribbon-trails
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=ribbon-trails
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/ribbon-trails.png`
 - **Core idea:** Draw fast movement as one continuous ribbon that tapers and fades with age, and stretch sparks along their velocity. Speed and direction read even in a still frame.
 - **Symptoms fixed:** `gappy trail`, `dotted`, `slow looking`, `no speed`, `weak swing`, `trail`
@@ -266,7 +266,7 @@ export function trailUpdate(base: THREE.Vector3, tip: THREE.Vector3) {
 ## 49. Depth-Faded Soft Particles
 
 - **ID:** `soft-particles` · **Aliases:** Soft particles · depth fade
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=soft-particles
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=soft-particles
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/soft-particles.png`
 - **Core idea:** Fade a particle's alpha as it nears the geometry behind it. Smoke and fog melt into floors and walls instead of showing razor-sharp seams.
 - **Symptoms fixed:** `hard edges`, `seam`, `smoke clipping`, `cut off particles`, `sprite clipping`, `fog`
@@ -341,7 +341,7 @@ const softMat = new THREE.ShaderMaterial({ fragmentShader: softParticleFrag, ver
 ## 50. Global Wind Field & Gust Bands
 
 - **ID:** `wind-field` · **Aliases:** Wind zone · per-object phase
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=wind-field
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=wind-field
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/wind-field.png`
 - **Core idea:** Drive every plant from one global wind plus noise gusts that roll across the world, and give each object its own phase. Fields shimmer in waves instead of swaying like metronomes.
 - **Symptoms fixed:** `robotic`, `synchronized`, `metronome`, `fake grass`, `static`, `uniform sway`, `wind`
@@ -423,7 +423,7 @@ grassMat.onBeforeCompile = (s) => {
 ## 51. Analytic SDF Shapes & Smooth-Min
 
 - **ID:** `sdf-smin` · **Aliases:** Signed distance · smin metaballs
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=sdf-smin
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=sdf-smin
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/sdf-smin.png`
 - **Core idea:** Describe shapes as distance functions and merge them with smooth-min instead of min. Blobs, liquids and soft UI shapes melt together with one parameter.
 - **Symptoms fixed:** `hard edges`, `crease`, `blobby`, `can't morph`, `liquid`, `goo`, `slime`
@@ -503,7 +503,7 @@ void main() {
 ## 52. Daylight Impact Backdrop
 
 - **ID:** `daylight-impact-backdrop` · **Aliases:** Dark disc under additive VFX
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=daylight-impact-backdrop
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=daylight-impact-backdrop
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/daylight-impact-backdrop.png`
 - **Core idea:** Additive glows vanish on bright daytime ground. Draw a quick dark, tinted disc under the burst first, then the additive layer: the spell pops even at noon.
 - **Symptoms fixed:** `washed out`, `invisible vfx`, `weak effect`, `can't see spell`, `daytime vfx`, `additive`
@@ -585,7 +585,7 @@ export function impactUpdate(t: number) {               // t = seconds since hit
 ## 53. Ambient Fauna & Responsive Detail
 
 - **ID:** `ambient-fauna` · **Aliases:** Reactive world · idle life
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=ambient-fauna
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=ambient-fauna
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/ambient-fauna.png`
 - **Core idea:** Let grass part around the hero, birds peck and scatter when they approach, and butterflies drift by. The world notices the player, so it feels alive.
 - **Symptoms fixed:** `dead world`, `static`, `lifeless`, `empty`, `boring environment`, `no life`

@@ -22,7 +22,7 @@
 ## 11. Hitstop / Freeze Frame
 
 - **ID:** `hitstop` · **Aliases:** Hit pause · impact freeze
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=hitstop
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=hitstop
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/hitstop.png`
 - **Core idea:** Freeze attacker and target for 35–65 ms the moment a hit connects, with a tiny shake on the victim. The brain registers contact and the hit feels heavy.
 - **Symptoms fixed:** `weightless`, `no impact`, `whiff`, `floaty combat`, `mushy hits`, `soft hits`
@@ -104,7 +104,7 @@ renderer.setAnimationLoop((now) => {
 ## 12. Coyote Time & Jump Buffering
 
 - **ID:** `coyote-jump-buffer` · **Aliases:** Grace window · input buffer
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=coyote-jump-buffer
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=coyote-jump-buffer
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/coyote-jump-buffer.png`
 - **Core idea:** Accept a jump for ~100 ms after walking off a ledge, and remember a jump pressed ~120 ms before landing. Players feel skilled instead of cheated by single frames.
 - **Symptoms fixed:** `unfair`, `unresponsive`, `eaten input`, `missed jump`, `cheap death`, `input lag`
@@ -184,7 +184,7 @@ export function fixedStep(dtMs: number) {
 ## 13. Telegraphing: Windup → Active → Recovery
 
 - **ID:** `telegraphing` · **Aliases:** Tells · punish window
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=telegraphing
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=telegraphing
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/telegraphing.png`
 - **Core idea:** Give every enemy attack a readable windup (pose, glow, ground decal), a short active window, and a vulnerable recovery. Danger becomes a skill check instead of a surprise.
 - **Symptoms fixed:** `unfair`, `cheap`, `surprise damage`, `unreadable`, `boring boss`, `no warning`
@@ -268,7 +268,7 @@ export function tick(dt: number) {
 ## 14. Trauma² Perlin Screen Shake
 
 - **ID:** `trauma-shake` · **Aliases:** Trauma system · directional kick
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=trauma-shake
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=trauma-shake
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/trauma-shake.png`
 - **Core idea:** Hits add 'trauma' that decays; shake is trauma squared, sampled from smooth noise, plus a quick kick away from the impact. Big hits rumble, small ones barely nudge.
 - **Symptoms fixed:** `jittery`, `buzzy`, `nauseous`, `cheap shake`, `too much shake`, `motion sick`
@@ -349,7 +349,7 @@ export function shakeUpdate(dt: number, reducedMotion: boolean) {
 ## 15. Choreographed Stagger & Pitch Ladder
 
 - **ID:** `stagger-pitch-ladder` · **Aliases:** Cascade · rising notes
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=stagger-pitch-ladder
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=stagger-pitch-ladder
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/stagger-pitch-ladder.png`
 - **Core idea:** Bring rewards in one by one, 45–70 ms apart, each with a slightly higher note. Seven stars become a little melody that builds instead of one muddy blast.
 - **Symptoms fixed:** `all at once`, `flat reward`, `boring reward`, `muddy`, `cluttered`, `drags`, `no build`
@@ -432,7 +432,7 @@ export function cascade(meshes: THREE.Object3D[], ding: AudioBuffer) {
 ## 16. Magnetized Loot: Pop · Hover · Zip · Punch
 
 - **ID:** `magnet-loot` · **Aliases:** Fly-to-counter collect
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=magnet-loot
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=magnet-loot
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/magnet-loot.png`
 - **Core idea:** Loot bursts out, hangs for a beat, then accelerates into the counter, which punches up on every arrival. Collecting money becomes the best moment of the loop.
 - **Symptoms fixed:** `boring collect`, `flat reward`, `linear`, `no juice`, `unsatisfying`, `coins`
@@ -519,7 +519,7 @@ export function lootUpdate(coins: Coin[], dt: number) {
 ## 17. I-Frames & Soft Target Assist
 
 - **ID:** `iframes-target-assist` · **Aliases:** Dodge invulnerability · lunge cone
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=iframes-target-assist
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=iframes-target-assist
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/iframes-target-assist.png`
 - **Core idea:** Make the player untouchable for a few frames mid-dodge, and gently steer attacks toward the nearest enemy inside a cone. Players feel more skilled than their thumbs are.
 - **Symptoms fixed:** `unfair`, `whiff`, `miss`, `clunky combat`, `hit during dodge`, `aim assist`
@@ -604,7 +604,7 @@ export function pickTarget(range = 3) {
 ## 18. Hitbox Forgiveness & Input Cancelling
 
 - **ID:** `hitbox-forgiveness` · **Aliases:** Generous hitboxes · tight hurtboxes
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=hitbox-forgiveness
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=hitbox-forgiveness
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/hitbox-forgiveness.png`
 - **Core idea:** Let the player's attacks reach a little further than the art and their hurtbox be a little smaller than the body, and let dodge cancel attack recovery. Near-misses go the player's way.
 - **Symptoms fixed:** `whiff`, `cheap hit`, `unfair`, `hitbox`, `clunky`, `unresponsive`, `hurtbox`
@@ -686,7 +686,7 @@ export const swingStart = () => victims.clear();
 ## 19. Tactile State Feedback & Reduced Motion
 
 - **ID:** `tactile-state-feedback` · **Aliases:** Press · hover · disabled < 100 ms
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=tactile-state-feedback
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=tactile-state-feedback
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/tactile-state-feedback.png`
 - **Core idea:** Every press shows a visible response within 100 ms: sink, darken, shadow shrink, settle. Locked buttons say why. Reduced motion keeps the beats at half the distance.
 - **Symptoms fixed:** `unresponsive`, `laggy button`, `double tap`, `no feedback`, `confusing`, `accessibility`

@@ -19,7 +19,7 @@
 ## 60. Trim Sheets & Shared-Material Architecture
 
 - **ID:** `trim-sheets` · **Aliases:** Atlas strips · one-material town
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=trim-sheets
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=trim-sheets
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/trim-sheets.png`
 - **Core idea:** Paint one texture of horizontal strips (planks, stone, roof, windows, trim) and map every building's faces onto them. A whole town uses one material: tiny memory, batched draws, a consistent look.
 - **Symptoms fixed:** `too many materials`, `draw calls`, `memory`, `texture memory`, `inconsistent`, `batching`
@@ -105,7 +105,7 @@ export function mergeDistrict(meshes: THREE.Mesh[]) {
 ## 61. Hi-Z Depth-Pyramid Occlusion Culling
 
 - **ID:** `hi-z-occlusion` · **Aliases:** GPU occlusion · HZB
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=hi-z-occlusion
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=hi-z-occlusion
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/hi-z-occlusion.png`
 - **Core idea:** Build a mip chain of the depth buffer that keeps the farthest depth per block, then test each object's bounds against the right mip in one lookup. Things hidden behind walls are never drawn.
 - **Symptoms fixed:** `slow city`, `too many draws`, `hidden objects drawn`, `gpu bound`, `overdraw`, `occlusion`
@@ -186,7 +186,7 @@ renderer.setAnimationLoop(() => {
 ## 62. MSDF / SDF Typography
 
 - **ID:** `msdf-typography` · **Aliases:** Distance-field fonts · TextMeshPro
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=msdf-typography
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=msdf-typography
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/msdf-typography.png`
 - **Core idea:** Store glyphs as distance fields instead of pixels. One small texture renders razor-sharp text at any zoom with free outlines and shadows; multi-channel SDF keeps corners sharp.
 - **Symptoms fixed:** `blurry text`, `pixelated font`, `jagged text`, `fuzzy ui`, `text scaling`, `turkish glyphs`
@@ -267,7 +267,7 @@ preloadFont({ font: FONT, characters: CHARS }, () => {
 ## 63. Mipmapping & Anisotropic Filtering
 
 - **ID:** `mip-aniso` · **Aliases:** Texture LOD · AF 16×
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=mip-aniso
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=mip-aniso
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/mip-aniso.png`
 - **Core idea:** Distant textures need pre-shrunk mips or they shimmer into moiré; plain trilinear blurs grazing floors; anisotropic filtering keeps roads and floors crisp toward the horizon.
 - **Symptoms fixed:** `shimmer`, `moire`, `flicker`, `crawling texture`, `blurry floor`, `aliasing`, `texture`
@@ -347,7 +347,7 @@ export function groundTexture(tex: THREE.Texture) {
 ## 64. Meshlets & Cluster LOD
 
 - **ID:** `meshlets-cluster-lod` · **Aliases:** Nanite-style patches
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=meshlets-cluster-lod
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=meshlets-cluster-lod
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/meshlets-cluster-lod.png`
 - **Core idea:** Split meshes into small clusters (~128 triangles) and pick detail per cluster from its screen size. Detail lives only where the camera is, with no whole-mesh pops.
 - **Symptoms fixed:** `lod pop`, `popping`, `too many triangles`, `gpu bound`, `mesh detail`, `nanite`
@@ -433,7 +433,7 @@ export function pickLod(lods: { error: number }[], dist: number, pxPerUnitAt1m: 
 ## 65. Spatial Hashing & Fixed-Timestep Interpolation
 
 - **ID:** `spatial-hash-fixed-timestep` · **Aliases:** O(1) grid · accumulator · render lerp
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=spatial-hash-fixed-timestep
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=spatial-hash-fixed-timestep
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/spatial-hash-fixed-timestep.png`
 - **Core idea:** Bucket objects into grid cells so each only checks its neighbours, and run physics at a fixed rate while rendering between the last two states. Thousands of objects, smooth at any frame rate.
 - **Symptoms fixed:** `stutter`, `jitter`, `slow collision`, `physics stutter`, `frame rate dependent`, `120hz`

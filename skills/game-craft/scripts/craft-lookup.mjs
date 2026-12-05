@@ -36,7 +36,7 @@ function enrich(t) {
   return {
     ...t,
     categoryName: catById[t.cat].name,
-    demo: `https://atakankarsli.github.io/game-craft/?term=${t.id}`,
+    demo: `https://game-craft-lab.vercel.app/?term=${t.id}`,
     reference: `references/${CAT_FILE[t.cat]}#${t.id}`,
     sheet: relSheet,
     sheetPath: absSheet,

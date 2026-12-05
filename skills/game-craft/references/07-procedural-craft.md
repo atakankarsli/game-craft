@@ -19,7 +19,7 @@
 ## 54. Perlin, Simplex & Worley Noise
 
 - **ID:** `noise-fields` · **Aliases:** Gradient noise · cellular noise
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=noise-fields
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=noise-fields
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/noise-fields.png`
 - **Core idea:** Pick the right noise: value noise is blocky, Perlin makes smooth hills, simplex drops the grid bias, Worley makes cells, cracks and caustics. Name the one you want and get it.
 - **Symptoms fixed:** `blocky noise`, `grid artifacts`, `repetitive`, `fake terrain`, `tiling`, `voronoi`
@@ -104,7 +104,7 @@ export function fbm(x: number, y: number, oct = 5) {
 ## 55. Domain Warping f(p + f(p))
 
 - **ID:** `domain-warping` · **Aliases:** Warped fBm · Quilez warp
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=domain-warping
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=domain-warping
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/domain-warping.png`
 - **Core idea:** Feed noise into the coordinates of more noise. Plain cloudy fBm turns into flowing marble, smoke swirls and painterly skies.
 - **Symptoms fixed:** `generic clouds`, `boring noise`, `fake sky`, `repetitive pattern`, `marble`, `lava`
@@ -189,7 +189,7 @@ void main() {
 ## 56. Poisson-Disc Sampling
 
 - **ID:** `poisson-disc` · **Aliases:** Blue-noise scatter · Bridson
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=poisson-disc
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=poisson-disc
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/poisson-disc.png`
 - **Core idea:** Scatter objects so none are closer than a minimum distance. You get natural spacing with clusters and clearings, instead of grids or random clumps.
 - **Symptoms fixed:** `grid`, `clumps`, `overlapping props`, `unnatural`, `repetitive scatter`, `forest`
@@ -272,7 +272,7 @@ scene.add(trees);
 ## 57. Wave Function Collapse
 
 - **ID:** `wfc` · **Aliases:** WFC · tile adjacency propagation
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=wfc
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=wfc
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/wfc.png`
 - **Core idea:** Start every cell as 'could be anything', collapse the most certain cell, and propagate which neighbours are still allowed. Rules you write grow coherent maps that never repeat.
 - **Symptoms fixed:** `repetitive levels`, `random mess`, `incoherent map`, `same layout`, `level generation`
@@ -359,7 +359,7 @@ export function wfc(W: number, H: number, T: number, compat: Uint32Array[], rng:
 ## 58. SDF Sculpting & Plane-Cut Rocks
 
 - **ID:** `sdf-plane-cut-rocks` · **Aliases:** Faceted stone · half-space cuts
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=sdf-plane-cut-rocks
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=sdf-plane-cut-rocks
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/sdf-plane-cut-rocks.png`
 - **Core idea:** Make stylised rock by intersecting a blob with a handful of random planes. You get chiselled facets that catch light in clean planes, not lumpy noise potatoes.
 - **Symptoms fixed:** `potato`, `lumpy rocks`, `blobby`, `mushy stone`, `bad rocks`, `stylized rock`
@@ -444,7 +444,7 @@ export function makeRock(seed: string, facets = 14) {
 ## 59. Boids Flocking
 
 - **ID:** `boids` · **Aliases:** Separation · alignment · cohesion
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=boids
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=boids
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/boids.png`
 - **Core idea:** Each fish or bird follows three local rules: don't crowd, match neighbours' heading, move toward the group. A living school emerges with no choreography.
 - **Symptoms fixed:** `robotic`, `random movement`, `lifeless crowd`, `fake flock`, `fish`, `birds`

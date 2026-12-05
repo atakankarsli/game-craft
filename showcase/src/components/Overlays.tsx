@@ -179,7 +179,7 @@ function LabBody({ t, lab, pinned, onPin }: { t: Term; lab: LabController; pinne
                     onClick={() => {
                       const base = window.location.protocol.startsWith("http")
                         ? `${window.location.origin}${window.location.pathname}`
-                        : "https://atakankarsli.github.io/game-craft/"
+                        : "https://game-craft-lab.vercel.app/"
                       copyText(`${base}?term=${t.id}`, "Link copied", `?term=${t.id}`)
                     }}
                   >

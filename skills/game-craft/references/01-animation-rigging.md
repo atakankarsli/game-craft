@@ -23,7 +23,7 @@
 ## 01. Inverse Kinematics & Foot Locking
 
 - **ID:** `ik-foot-locking` · **Aliases:** Two-bone IK · foot planting
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=ik-foot-locking
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=ik-foot-locking
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/ik-foot-locking.png`
 - **Core idea:** Solve the leg backwards from where the foot must land, then pin the foot while it carries weight. Feet meet stairs and slopes instead of floating above them or sinking in.
 - **Symptoms fixed:** `floating`, `skating`, `sliding`, `clipping`, `foot sliding`, `feet in ground`, `stairs`, `hovering`
@@ -110,7 +110,7 @@ function solveFeet(dt: number, contact: number) {
 ## 02. Smear Frames & Motion Arcs
 
 - **ID:** `smear-frames` · **Aliases:** Smears · multiples · drybrush
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=smear-frames
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=smear-frames
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/smear-frames.png`
 - **Core idea:** On fast moves, draw one stretched, streaky frame along the motion arc instead of a crisp object in two far-apart places. The eye reads one fast stroke, not a strobe.
 - **Symptoms fixed:** `strobing`, `stutter`, `choppy`, `flicker`, `teleport`, `too fast`, `doubled`
@@ -190,7 +190,7 @@ mat.customProgramCacheKey = () => 'smear-v1';
 ## 03. Anticipation, Overshoot & Settle
 
 - **ID:** `anticipation-overshoot` · **Aliases:** Wind-up · weighted easing
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=anticipation-overshoot
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=anticipation-overshoot
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/anticipation-overshoot.png`
 - **Core idea:** Move a little backwards before the main move, pass the target by 5–10 %, then settle in one or two shrinking swings. Same duration as linear, but it reads as weight and intent.
 - **Symptoms fixed:** `robotic`, `linear`, `stiff`, `mechanical`, `lifeless`, `dead stop`, `cheap ui`
@@ -272,7 +272,7 @@ function springTo(target: Vector3) {
 ## 04. Second-Order Springs & Follow-Through
 
 - **ID:** `spring-follow-through` · **Aliases:** Jiggle chains · f / ζ / r
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=spring-follow-through
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=spring-follow-through
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/spring-follow-through.png`
 - **Core idea:** Drive ears, capes, antennas and UI with a spring defined by frequency, damping and response. They lag, overshoot and settle on their own after the body stops.
 - **Symptoms fixed:** `rigid`, `stiff`, `wobbly`, `jelly`, `floppy`, `no follow through`, `glued on`
@@ -359,7 +359,7 @@ class SecondOrder {
 ## 05. Volume-Preserving Squash & Stretch
 
 - **ID:** `squash-stretch-volume` · **Aliases:** scaleX × scaleY = 1
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=squash-stretch-volume
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=squash-stretch-volume
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/squash-stretch-volume.png`
 - **Core idea:** Stretch along the direction of travel and squash on impact, but always shrink the other axis by the same factor. The ball deforms like rubber instead of inflating.
 - **Symptoms fixed:** `rubbery`, `inflating`, `rigid`, `no impact`, `balloon`, `mass changes`, `stiff bounce`
@@ -441,7 +441,7 @@ export function squashUpdate(vel: Vector3, dt: number) {
 ## 06. Stepped Keys / Animating on 2s
 
 - **ID:** `stepped-on-twos` · **Aliases:** Holds · on twos · Spider-Verse look
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=stepped-on-twos
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=stepped-on-twos
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/stepped-on-twos.png`
 - **Core idea:** Hold each character pose for two frames while the camera and effects still move every frame. Motion gets a snappy, hand-drawn bite instead of floaty interpolation.
 - **Symptoms fixed:** `floaty`, `mushy`, `too smooth`, `lacks punch`, `laggy`, `choppy`, `weightless`
@@ -520,7 +520,7 @@ renderer.setAnimationLoop(() => {
 ## 07. Root Motion & Additive Masked Layers
 
 - **ID:** `root-motion-additive` · **Aliases:** Avatar mask · upper-body layer
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=root-motion-additive
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=root-motion-additive
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/root-motion-additive.png`
 - **Core idea:** Let the walk cycle move the root so feet never slide, and layer a recoil on the upper body only, added on top. The legs keep walking while the torso kicks back.
 - **Symptoms fixed:** `skating`, `sliding`, `legs freeze`, `ice skating`, `foot sliding`, `recoil`
@@ -599,7 +599,7 @@ export function fire() { shot.reset().setEffectiveWeight(1).play(); }
 ## 08. Blend Shapes & Procedural Look-At
 
 - **ID:** `blend-shapes-lookat` · **Aliases:** Morph targets · eye tracking · blinks
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=blend-shapes-lookat
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=blend-shapes-lookat
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/blend-shapes-lookat.png`
 - **Core idea:** Mix sculpted face shapes by weight for expressions, and aim eyes and head at what matters with springy, clamped look-at plus blinks every 2–5 s. A static face becomes a character.
 - **Symptoms fixed:** `dead eyes`, `mannequin`, `static face`, `creepy`, `lifeless`, `stare`, `uncanny`
@@ -684,7 +684,7 @@ export function faceUpdate(dt: number, lookWorld: THREE.Vector3) {
 ## 09. Motion Matching & Inertialization
 
 - **ID:** `motion-matching-inertialization` · **Aliases:** Pose database · zero-pop transitions
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=motion-matching-inertialization
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=motion-matching-inertialization
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/motion-matching-inertialization.png`
 - **Core idea:** Pick the next frame by searching a database for the pose and velocity closest to where you are and want to go; then hide the switch by decaying the old pose offset instead of crossfading.
 - **Symptoms fixed:** `pop`, `snap`, `transition pop`, `floaty`, `mushy blend`, `unresponsive`, `sluggish`
@@ -765,7 +765,7 @@ function inertialOffset(x0: number, v0: number, halfLife: number, t: number) {
 ## 10. Line of Action & Contrapposto
 
 - **ID:** `line-of-action` · **Aliases:** C / S curve · weight shift
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=line-of-action
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=line-of-action
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/line-of-action.png`
 - **Core idea:** Pose the whole body along one clear curve, and tilt shoulders against hips with weight on one leg. The pose reads at a glance and the character looks alive even standing still.
 - **Symptoms fixed:** `stiff`, `t-pose`, `symmetric`, `boring pose`, `wooden`, `lifeless`, `static idle`

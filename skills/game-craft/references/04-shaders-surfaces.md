@@ -22,7 +22,7 @@
 ## 29. World-Space Triplanar Mapping
 
 - **ID:** `triplanar` · **Aliases:** No UVs · cliff-stretch fix
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=triplanar
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=triplanar
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/triplanar.png`
 - **Core idea:** Project the texture from three axes and blend by the surface normal. Cliffs, rocks and terrain get even detail on every face with no UV stretching.
 - **Symptoms fixed:** `stretching`, `streaks`, `smeared texture`, `uv seams`, `blurry cliffs`, `terrain`
@@ -101,7 +101,7 @@ vec3 triplanar(sampler2D t, vec3 p, vec3 n, float k) {
 ## 30. Single-Sample Matcap Shading
 
 - **ID:** `matcap` · **Aliases:** Lit sphere · MatCap
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=matcap
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=matcap
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/matcap.png`
 - **Core idea:** Store a whole material's lighting as a picture of a sphere and look it up with the view-space normal. Clay, gold, jade or velvet for one texture fetch, no lights needed.
 - **Symptoms fixed:** `cheap material`, `plastic`, `expensive shader`, `flat`, `slow lighting`, `low end`
@@ -174,7 +174,7 @@ for (const coin of coins) coin.material = clay;
 ## 31. Radial / Transferred Foliage Normals
 
 - **ID:** `radial-foliage-normals` · **Aliases:** Canopy normals · painted trees
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=radial-foliage-normals
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=radial-foliage-normals
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/radial-foliage-normals.png`
 - **Core idea:** Replace each leaf card's own normal with the direction from the canopy centre. Hundreds of leaves light as one soft cloud with a bright side and a cool shadow side.
 - **Symptoms fixed:** `noisy foliage`, `speckled trees`, `confetti`, `busy leaves`, `messy trees`, `ghibli`
@@ -256,7 +256,7 @@ export function radialNormals(geom: THREE.BufferGeometry, blend = 0.8) {
 ## 32. Bayer Ordered Dithering
 
 - **ID:** `bayer-dither` · **Aliases:** Screen-door transparency · dither fade
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=bayer-dither
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=bayer-dither
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/bayer-dither.png`
 - **Core idea:** Fade objects by discarding pixels in a fixed 4×4 pattern instead of alpha blending. They stay opaque, depth-correct and cheap, with no sorting errors.
 - **Symptoms fixed:** `sorting`, `transparency pop`, `wrong order`, `overdraw`, `alpha sorting`, `lod fade`
@@ -337,7 +337,7 @@ mat.onBeforeCompile = (s) => {
 ## 33. Notan 3-Value Grouping & Chroma Floor
 
 - **ID:** `notan-chroma-floor` · **Aliases:** Squint test · OKLCH ≥ 0.08
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=notan-chroma-floor
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=notan-chroma-floor
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/notan-chroma-floor.png`
 - **Core idea:** Organise the frame into three big value shapes (dark, mid, light) that read when you squint, and keep every intended colour above OKLCH chroma 0.08. Images read at a glance and never go muddy.
 - **Symptoms fixed:** `muddy`, `grey`, `washed out`, `unreadable`, `busy`, `dull colours`, `low contrast`
@@ -414,7 +414,7 @@ void mainImage(const in vec4 inputColor, const in vec2 uv, out vec4 outputColor)
 ## 34. Filmic Highlight Roll-Off & Split Toning
 
 - **ID:** `filmic-rolloff` · **Aliases:** Tone-map shoulder · ACES / AgX / Neutral
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=filmic-rolloff
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=filmic-rolloff
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/filmic-rolloff.png`
 - **Core idea:** Compress bright light smoothly into white instead of clipping it, and tint shadows and highlights slightly apart. Suns and lanterns keep their colour and the frame looks graded.
 - **Symptoms fixed:** `blown out`, `clipped`, `overexposed`, `yellow highlights`, `harsh`, `flat white`, `hdr`
@@ -498,7 +498,7 @@ composer.addPass(new RenderPass(scene, camera)); composer.addPass(split); compos
 ## 35. Inverted-Hull Ink & Painterly Dab Pass
 
 - **ID:** `inverted-hull-outline` · **Aliases:** Back-face outline · gouache filter
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=inverted-hull-outline
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=inverted-hull-outline
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/inverted-hull-outline.png`
 - **Core idea:** Draw each mesh again, slightly inflated, back faces only, in ink colour for crisp outlines; then optionally paint the image in small oriented dabs while guarding the edges.
 - **Symptoms fixed:** `flat`, `melting shapes`, `no outline`, `blurry`, `smeared`, `mushy`, `toon`
@@ -581,7 +581,7 @@ export function addOutline(mesh: THREE.Mesh, px = 2.5, color = '#2a1a1f') {
 ## 36. Subsurface Scattering (Backlit)
 
 - **ID:** `subsurface-scattering` · **Aliases:** SSS · translucency · thickness map
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=subsurface-scattering
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=subsurface-scattering
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/subsurface-scattering.png`
 - **Core idea:** Let light pass through thin parts (leaves, ears, gummy candy, wax) and come out tinted. Backlit objects glow from inside instead of turning into dark cardboard.
 - **Symptoms fixed:** `plastic`, `cardboard`, `dead leaves`, `waxy`, `no glow`, `flat skin`, `backlit`
@@ -665,7 +665,7 @@ mat.onBeforeCompile = (s) => {
 ## 37. Colour Script, Halation & Chromatic Offset
 
 - **ID:** `colour-script-halation` · **Aliases:** Beat palettes · film bloom · fringing
-- **Live interactive demo:** https://atakankarsli.github.io/game-craft/?term=colour-script-halation
+- **Live interactive demo:** https://game-craft-lab.vercel.app/?term=colour-script-halation
 - **12-frame visual sheet (for vision agents & humans):** `assets/sheets/colour-script-halation.png`
 - **Core idea:** Plan a palette per story beat across the game, then add film-style halation (a red-orange glow around bright lights) and a whisper of colour fringing at the edges. Every level gets its own mood.
 - **Symptoms fixed:** `same look`, `boring palette`, `sterile`, `digital`, `no mood`, `monotonous`, `grading`
