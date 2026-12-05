@@ -1,0 +1,15 @@
+# Dependencies & build caches
+node_modules/
+showcase/node_modules/
+showcase/dist/
+
+# Local captures & clips
+clips/
+tmp/
+*.log
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

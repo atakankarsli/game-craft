@@ -1,0 +1,27 @@
+{
+  "name": "game-craft",
+  "version": "1.0.0",
+  "description": "65 visual game-polish techniques with 12-frame agent contact sheets, Unity URP & Three.js implementation recipes, and runtime verification workflows.",
+  "author": {
+    "name": "Atakan Karsli",
+    "url": "https://github.com/atakankarsli"
+  },
+  "homepage": "https://atakankarsli.github.io/game-craft/",
+  "repository": "https://github.com/atakankarsli/game-craft",
+  "license": "MIT",
+  "keywords": [
+    "gamedev",
+    "unity",
+    "threejs",
+    "shaders",
+    "animation",
+    "vfx",
+    "game-feel",
+    "lighting",
+    "agent-skills"
+  ],
+  "skills": [
+    "./skills/game-craft",
+    "./skills/game-craft-verify"
+  ]
+}

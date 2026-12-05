@@ -1,0 +1,19 @@
+{
+  "name": "game-craft",
+  "owner": {
+    "name": "Atakan Karsli",
+    "url": "https://github.com/atakankarsli"
+  },
+  "metadata": {
+    "description": "65 visual game-polish techniques, 12-frame agent contact sheets, Unity URP & Three.js recipes, and runtime verification for coding agents.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "game-craft",
+      "source": "./",
+      "description": "Build, test, and polish games using 65 visual craft techniques with 12-frame contact sheets, Unity URP & Three.js recipes, and measurable checks.",
+      "version": "1.0.0"
+    }
+  ]
+}
